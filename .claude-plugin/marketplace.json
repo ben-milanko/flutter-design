@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "flutter-design",
+  "description": "Distinctive, production-grade Flutter UI design skill",
+  "owner": {
+    "name": "Ben Milanko"
+  },
+  "plugins": [
+    {
+      "name": "flutter-design",
+      "description": "Create distinctive, production-grade Flutter interfaces with high design quality. Generates creative, polished Dart that avoids generic Material 'AI slop' aesthetics.",
+      "author": {
+        "name": "Ben Milanko"
+      },
+      "category": "design",
+      "source": "./"
+    }
+  ]
+}

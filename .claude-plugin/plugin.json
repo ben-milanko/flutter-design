@@ -1,0 +1,15 @@
+{
+  "name": "flutter-design",
+  "description": "Flutter design skill for distinctive, production-grade UI/UX implementation in Dart",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ben Milanko"
+  },
+  "keywords": [
+    "flutter",
+    "dart",
+    "ui",
+    "design",
+    "frontend"
+  ]
+}
